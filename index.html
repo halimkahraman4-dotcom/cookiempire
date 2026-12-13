@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<meta name="google-site-verification" content="qpLnaj8NIPxVVjwQ7SxmynBcIoAsvavFu8Au7ClgRhM" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#ffffff">
 <title>Cookie Empire</title>
 <style>
@@ -69,12 +69,32 @@ body.s2 #pn{background:linear-gradient(#2e0d16,#14040a);box-shadow:0 -2px 20px #
 #bpg canvas.pa{width:100%;height:90px;display:block;background:#0001;border-radius:6px;margin:4px 0}.tl{display:block;padding:5px 2px;border-bottom:1px solid #0002;color:#14513a;font-weight:700}
 #bf{color:#e8c85a;font-size:11px;text-align:center;min-height:14px}.br{width:42px;display:flex;flex-direction:column;justify-content:space-between;flex:none}
 @media(min-width:560px){.bl{width:170px}#bpg{font-size:14px}}
-#beta{position:fixed;right:6px;bottom:4px;font:10px/1 sans-serif;color:#000;pointer-events:none;z-index:50}#beta b{color:#e02020;font-weight:700}</style></head><body class="s0">
+#beta{position:fixed;right:6px;bottom:4px;font:10px/1 sans-serif;color:#000;pointer-events:none;z-index:50}#beta b{color:#e02020;font-weight:700}
+#sb{position:absolute;right:7px;top:52px;display:flex;flex-direction:column;gap:8px;z-index:6}
+#sb button{width:42px;height:42px;padding:0;border-radius:50%;border:1px solid var(--ln);background:var(--cd);color:var(--ac);display:flex;align-items:center;justify-content:center;font:800 22px/1 system-ui,sans-serif;cursor:pointer;box-shadow:0 1px 4px #4a322014;-webkit-tap-highlight-color:transparent}
+#sb button:hover{border-color:var(--ac)}#sb button:active{transform:scale(.93)}#sb svg{width:24px;height:24px}
+#mdl{position:fixed;inset:0;display:none;align-items:center;justify-content:center;z-index:26;background:#2a1a0e8c;padding:calc(env(safe-area-inset-top) + 14px) 14px calc(env(safe-area-inset-bottom) + 14px);overscroll-behavior:contain}
+#mdl.on{display:flex}
+#mdl .svc{position:relative;box-sizing:border-box;width:min(100%,410px);max-height:100%;overflow-y:auto;-webkit-overflow-scrolling:touch;background:var(--pn);border:1px solid var(--ln);border-radius:20px;box-shadow:0 14px 44px #2a1a0e66;padding:22px 20px 18px;color:var(--fg);font-size:14px;line-height:1.5;text-align:left}
+#mdl h3{margin:0 42px 10px 0;font-size:20px;line-height:1.25;padding-bottom:8px;border-bottom:2px solid var(--ac)}
+#mdl p{margin:0 0 10px}
+#mdl .svx{position:absolute;top:10px;right:10px;width:36px;height:36px;padding:0;border-radius:50%;border:1px solid var(--ln);background:var(--cd);color:var(--fg);font-size:18px;line-height:1;cursor:pointer}
+#mdl .svx:hover{border-color:var(--ac)}
+#mdl .svb{border:0;border-radius:12px;padding:12px 20px;font-weight:800;font-size:15px;background:var(--ac);color:#fff;cursor:pointer;margin:2px 6px 2px 0}
+#mdl .svb.s{background:var(--cd);color:var(--fg);border:1px solid var(--ln)}#mdl .svb:active{transform:scale(.97)}
+#mdl textarea{display:block;box-sizing:border-box;width:100%;min-height:92px;margin:8px 0;padding:10px;border:1px solid var(--ln);border-radius:12px;background:var(--cd);color:var(--fg);font:16px/1.35 ui-monospace,Menlo,Consolas,monospace;resize:none;word-break:break-all;-webkit-user-select:text;user-select:text}
+#mdl textarea:focus{outline:2px solid var(--ac);outline-offset:0}
+#mdl hr{border:0;border-top:1px solid var(--ln);margin:16px 0 12px}
+#mdl .sve{color:#e02020;font-weight:700;font-size:13px;margin:0 0 8px;display:none}
+#mdl .svw{color:#e02020;font-weight:800;margin:16px 0 0}
+#mdl .svr{color:var(--ac);font-weight:800}
+</style></head><body class="s0">
 <div class="bg" id="b1"></div><div class="bg" id="b2"></div>
-<div id="top"><button id="del">🗑️</button><button id="snd">🔊</button><div id="cnt">0</div><div id="cps"></div><div id="cur"></div></div>
+<div id="top"><button id="del">🗑️</button><button id="snd">🔊</button><div id="sb"><button id="hlp" type="button" aria-label="Game info">?</button><button id="bkp" type="button" aria-label="Back up or restore your save"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5 5.5 4.5h13L21 8.5"/><rect x="2" y="8.5" width="20" height="7.5" rx="1.8"/><path d="M7 16v4.5h10V16"/><path d="M9.5 18.3h5"/><path d="M5.5 12.2h6"/><circle cx="18" cy="12.2" r=".9" fill="currentColor"/></svg></button></div><div id="cnt">0</div><div id="cps"></div><div id="cur"></div></div>
 <div id="stage"><canvas id="cv"></canvas><div id="buff"></div><div id="wb"><div id="wn"></div><div class="pb"><i id="wf"></i></div></div></div>
 <div id="pn"><div id="tb"></div><div id="lst"></div></div>
-<div id="ov"></div><div id="bk"></div><div id="toast"></div>
+<div id="ov"></div><div id="bk"></div><div id="mdl"><div class="svc" id="svi" role="dialog" aria-modal="true" aria-label="About Cookie Empire"><button class="svx" type="button" data-x aria-label="Close">✕</button><h3>🍪 Cookie Empire</h3><p>Welcome to Cookie Empire, a cookie-baking idle game! Tap the giant cookie, buy buildings and upgrades, open chests, collect eggs and grow your tiny bakery into a mighty cookie empire.</p><p>The game is currently in <b class="svr">Beta</b>. New content, features and improvements are on the way, so stay tuned!</p><p class="svw">Please remember to back up your save code regularly! Since the game is in Beta, future updates or resets may wipe browser data.</p></div><div class="svc" id="svs" role="dialog" aria-modal="true" aria-label="Save backup" style="display:none"><button class="svx" type="button" data-x aria-label="Close">✕</button><h3>Save Backup</h3><p><b>Do you want to back up your save?</b></p><button class="svb" id="bkb" type="button">Backup</button><div id="bkr" style="display:none"><textarea id="bkt" readonly rows="4" aria-label="Your save code"></textarea></div><hr><p><b>Have a save code?</b> Paste it below to restore your progress.</p><textarea id="ldt" rows="4" placeholder="Paste your save code here" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea><p class="sve" id="lde"></p><div id="ldb"><button class="svb" id="ldg" type="button">Load Save</button></div><div id="ldc" style="display:none"><p><b>This will replace your current progress. Continue?</b></p><button class="svb" id="ldy" type="button">Yes, load it</button><button class="svb s" id="ldn" type="button">Cancel</button></div></div></div>
+<div id="toast"></div>
 <div id="beta">This Game is <b>Beta</b></div>
 <script>
 (function(){'use strict';
@@ -191,7 +211,7 @@ function unpack(t){try{const k=String(t).split('.');if(k.length!=2||k[1]!==hsh(S
 const GF=new Float64Array(1),GU=new Uint32Array(GF.buffer),GM0=(Math.random()*4294967296)>>>0,GM1=(Math.random()*4294967296)>>>0,GR=new WeakMap();
 function genc(v,t){GF[0]=v;t[0]=(GU[0]^GM0)>>>0;t[1]=(GU[1]^GM1)>>>0}
 function guard(o){const K=['c','g','r','tot','gT','rT'],real={},sh={},t=[0,0];K.forEach(k=>{real[k]=o[k];genc(real[k],t);sh[k]=[t[0],t[1]];Object.defineProperty(o,k,{enumerable:true,get:()=>real[k],set:v=>{real[k]=v;genc(v,t);sh[k]=[t[0],t[1]]}})});GR.set(o,()=>K.every(k=>{genc(real[k],t);return sh[k][0]===t[0]&&sh[k][1]===t[1]}));return o}
-function sane(){const a=S,tl=n=>a[n]<-1e-6||a[n]===Infinity;if(tl('c')||tl('tot')||tl('g')||tl('gT')||tl('r')||tl('rT'))return 0;return a.c<=a.tot*1.000001+10&&a.g<=a.gT*1.000001+10&&a.r<=a.rT*1.000001+10}
+function sane(a){a=a||S;const tl=n=>a[n]<-1e-6||a[n]===Infinity;if(tl('c')||tl('tot')||tl('g')||tl('gT')||tl('r')||tl('rT'))return 0;return a.c<=a.tot*1.000001+10&&a.g<=a.gT*1.000001+10&&a.r<=a.rT*1.000001+10}
 function chk(){if(dead||cheat||!S)return;if(!GR.get(S)()||!sane())flag()}
 function deepFreeze(o){if(o&&typeof o=='object'&&!Object.isFrozen(o)&&(Array.isArray(o)||Object.getPrototypeOf(o)===Object.prototype)){Object.freeze(o);Object.values(o).forEach(deepFreeze)}return o}
 const nw=()=>guard({c:0,tot:0,g:0,gT:0,r:0,rT:0,ck:0,hit:0,t:0,n:{},u1:0,u2:0,won:0,pc:0,bu:0,ts:0,w:0,wc:0,gcn:0,ach:{},na:0,eg:{},ch:{},pity:0,co:0,kz:null,rae:null,k1:0,r1:0,man:0});
@@ -511,6 +531,35 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden){hid=1;save
 document.addEventListener('gesturestart',e=>e.preventDefault());
 addEventListener('resize',rsz);
 // ================= START =================
+// ================= INFO WINDOW & SAVE BACKUP =================
+(()=>{
+const mdl=$('#mdl'),pI=$('#svi'),pS=$('#svs'),sb=$('#sb'),wbE=$('#wb'),topE=$('#top'),sndE=$('#snd'),err=$('#lde'),KEYS=['kk3','kmu'];let pend=null,lastF=null;
+const b64e=t=>{let s='';new TextEncoder().encode(t).forEach(v=>s+=String.fromCharCode(v));return btoa(s)};
+const b64d=t=>{const s=atob(t),by=new Uint8Array(s.length);for(let i=0;i<s.length;i++)by[i]=s.charCodeAt(i);return new TextDecoder('utf-8',{fatal:true}).decode(by)};
+function placeSB(){const t=topE.getBoundingClientRect(),w=wbE.style.display=='block';sb.style.top=((w?wbE.getBoundingClientRect().bottom:sndE.getBoundingClientRect().bottom)+8-t.top)+'px'}
+if(window.ResizeObserver){const ro=new ResizeObserver(placeSB);ro.observe(topE);ro.observe(wbE)}
+new MutationObserver(placeSB).observe(wbE,{attributes:true,attributeFilter:['style']});addEventListener('resize',placeSB);placeSB();
+function resetSave(){pend=null;err.style.display='none';$('#ldb').style.display='';$('#ldc').style.display='none'}
+function openM(w){lastF=document.activeElement;resetSave();pI.style.display=w==1?'':'none';pS.style.display=w==2?'':'none';mdl.classList.add('on');(w==1?pI:pS).scrollTop=0}
+function closeM(){mdl.classList.remove('on');resetSave();$('#bkt').value='';$('#bkr').style.display='none';$('#ldt').value='';if(lastF&&lastF.focus)try{lastF.focus()}catch(e){}}
+$('#hlp').onclick=()=>openM(1);$('#bkp').onclick=()=>openM(2);
+mdl.addEventListener('click',e=>{if(e.target===mdl||e.target.closest('[data-x]'))closeM()});
+document.addEventListener('keydown',e=>{if(e.key=='Escape'&&mdl.classList.contains('on'))closeM()});
+async function copyTxt(t,el){try{await navigator.clipboard.writeText(t);return 1}catch(e){}try{el.focus();el.select();el.setSelectionRange(0,t.length);return document.execCommand('copy')}catch(e){return 0}}
+$('#bkb').onclick=async()=>{save();const d={};KEYS.forEach(k=>{try{const v=localStorage.getItem(k);if(v!==null)d[k]=v}catch(e){}});
+ if(!d.kk3){toast('Nothing to back up yet');return}
+ const code=b64e(JSON.stringify({g:'CookieEmpire',v:1,d})),t=$('#bkt');t.value=code;$('#bkr').style.display='block';
+ toast(await copyTxt(code,t)?'Save code copied!':'Select the code and copy it manually')};
+function parseCode(raw){try{const t=String(raw).replace(/\s+/g,'');if(!t||!/^[A-Za-z0-9+/]+={0,2}$/.test(t))return null;const o=JSON.parse(b64d(t));if(!o||o.g!=='CookieEmpire'||o.v!==1||!o.d||typeof o.d.kk3!=='string')return null;
+ const v=unpack(o.d.kk3);if(!v||!['c','tot','g','gT','r','rT'].every(k=>typeof v[k]=='number')||!sane(v)||v.ts>Date.now()+6e5)return null;
+ if(o.d.kmu!==undefined&&o.d.kmu!=='0'&&o.d.kmu!=='1')return null;return o.d}catch(e){return null}}
+$('#ldg').onclick=()=>{const d=parseCode($('#ldt').value);if(!d){err.textContent='Invalid save code. Please check it and try again.';err.style.display='block';return}
+ err.style.display='none';pend=d;$('#ldb').style.display='none';$('#ldc').style.display='block'};
+$('#ldn').onclick=resetSave;
+$('#ldy').onclick=()=>{const d=pend;if(!d)return;dead=1;
+ try{localStorage.setItem('kk3',d.kk3);if(d.kmu!==undefined)localStorage.setItem('kmu',d.kmu)}catch(e){dead=0;resetSave();err.textContent='Could not write the save (browser storage is unavailable).';err.style.display='block';return}
+ toast('Save loaded! Reloading...');location.reload()};
+})();
 if(!load())return;I.forEach(i=>{if(i.D&&!i.P)i.P=parse(i.D)});[I,M,CH,EG,EGM,EB].forEach(deepFreeze);lastT=S.ts||Date.now();own();$('#snd').textContent=mute?'🔇':'🔊';theme();tabs();shop();sched();requestAnimationFrame(frame);
 })();
 </script></body></html>
